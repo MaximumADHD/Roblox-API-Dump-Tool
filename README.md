@@ -5,10 +5,7 @@
 <hr/>
 
 # What is this?
-The Roblox API Dump Tool is a utility program that allows you to browse a human-readable dump of Roblox's Lua API, and view upcoming changes to the API before they are officially released. I developed this tool alongside Roblox's JSON API Dump feature while I was an intern at Roblox.
-
-This project's source code aims to be a foundational reference for working with the JSON API Dump, and how you can interpret its data for your own projects!
-It also serves to replace Roblox's original API Dump, as this tool can generate a full dump of Roblox's API in a similar fashion to the original one, but with much more flexibility over how the data is presented.
+The Roblox API Dump Tool is an **unofficial** utility program that allows you to browse a human-readable dump of Roblox's Lua API, and view what was recently changed in Roblox’s API. This project's source code aims to be a foundational reference for working with the JSON API Dump, and how you can interpret its data for your own projects! It also serves to replace Roblox's original API Dump, as this tool can generate a full dump of Roblox's API in a similar fashion to the original one, but with much more flexibility over how the data is presented.
 
 # Download Link
 You can download the latest version of the program directly through this link:
